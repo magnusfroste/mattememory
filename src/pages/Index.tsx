@@ -19,7 +19,8 @@ const Index = () => {
   const modes = ['antal', 'taltvilling', 'addition'] as const;
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-background via-background to-muted/30 px-4 py-8">
+    // pt-24 on phones: the 80 px nearest Kotten's corner stay empty
+    <div className="min-h-screen bg-gradient-to-b from-background via-background to-muted/30 px-4 pt-24 pb-8 sm:py-8">
       {/* Sound toggle */}
       <div className="fixed top-4 right-4 z-50">
         <SoundToggle enabled={soundEnabled} onToggle={toggleSound} />
