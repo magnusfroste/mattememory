@@ -103,10 +103,12 @@ export default function GamePage() {
       {/* Header */}
       <header className="max-w-4xl mx-auto mb-8">
         <div className="flex items-center justify-between">
+          {/* starts right of Skolappar's Kotten home button in the top-left corner (80 × 80 px, also at zoom 0.9) */}
           <Button
             variant="ghost"
             onClick={handleBack}
             className="flex items-center gap-2 text-lg hover:bg-card"
+            style={{ marginLeft: 'calc(80px + env(safe-area-inset-left))' }}
           >
             <ArrowLeft className="w-5 h-5" />
             Tillbaka
